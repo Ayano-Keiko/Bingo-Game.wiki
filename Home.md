@@ -1,4 +1,4 @@
-Welcome to the Bingo-Game wiki!
+A Chinese Style Bingo Game
 
 1. Use pseudo-random numbers to simulate Lottery.
 2. Very user-friendly UI
