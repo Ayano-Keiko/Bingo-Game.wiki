@@ -1,3 +1,4 @@
+# Bingo Game
 A Chinese Style Bingo Game
 
 1. Use pseudo-random numbers to simulate Lottery.
